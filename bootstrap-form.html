@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDA - Formulaire de Changement de Compteur</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container py-5">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white text-center py-3">
+                <h3 class="mb-0">ELECTRICITÉ D'ANJOUAN</h3>
+                <p class="mb-0">Formulaire de Demande de Changement de Compteur</p>
+            </div>
+            <div class="card-body">
+                <form class="needs-validation" novalidate>
+                    <div class="row g-3">
+                        <!-- Informations de référence -->
+                        <div class="col-md-6">
+                            <label class="form-label">Numéro de Référence</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Date</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <!-- Informations du compteur -->
+                        <div class="col-md-6">
+                            <label class="form-label">N° Police d'Ancien Compteur</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Type de compteur</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <!-- Usage -->
+                        <div class="col-12">
+                            <label class="form-label">Usage</label>
+                            <div class="d-flex gap-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="usage" id="domestique" required>
+                                    <label class="form-check-label" for="domestique">Domestique</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="usage" id="epicerie">
+                                    <label class="form-check-label" for="epicerie">Épicerie</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="usage" id="industriel">
+                                    <label class="form-check-label" for="industriel">Industriel</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="usage" id="administratif">
+                                    <label class="form-check-label" for="administratif">Bâtiment Administratif</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Informations personnelles -->
+                        <div class="col-12">
+                            <h5 class="border-bottom pb-2">Informations Concernant le Demandeur</h5>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Nom et prénom</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Nationalité</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Localité</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Adresse Privée</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Quartier et emplacement de l'Installation CPP</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">N° Carte d'identité/Passeport/Permis</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Date et Lieu de naissance</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <!-- Statut -->
+                        <div class="col-12">
+                            <label class="form-label">Statut</label>
+                            <div class="row g-3">
+                                <div class="col-auto">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="statut" id="agent" required>
+                                        <label class="form-check-label" for="agent">Agent de l'EDA</label>
+                                    </div>
+                                </div>
+                                <div class="col-auto">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="statut" id="fonctionnaire">
+                                        <label class="form-check-label" for="fonctionnaire">Fonctionnaire</label>
+                                    </div>
+                                </div>
+                                <div class="col-auto">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="statut" id="entrepreneur">
+                                        <label class="form-check-label" for="entrepreneur">Entrepreneur</label>
+                                    </div>
+                                </div>
+                                <div class="col-auto">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="statut" id="employe">
+                                        <label class="form-check-label" for="employe">Employé</label>
+                                    </div>
+                                </div>
+                                <div class="col-auto">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="statut" id="commercant">
+                                        <label class="form-check-label" for="commercant">Commerçant(e)</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact -->
+                        <div class="col-md-6">
+                            <label class="form-label">Téléphone fixe</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Portable</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+
+                        <!-- Paiement -->
+                        <div class="col-12">
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle"></i> MODE DE RÈGLEMENT PAR VIREMENT ET PAS D'ENGAGEMENT POUR LES AGENTS DE L'EDA
+                            </div>
+                        </div>
+
+                        <!-- Déclaration -->
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="declaration" required>
+                                <label class="form-check-label" for="declaration">
+                                    Je certifie sur l'honneur que les informations ci-dessus sont exactes et je m'engage à informer l'EDA d'un éventuel changement. J'accepte les termes et conditions définis à l'annexe.
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">Nom du demandeur</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Date</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <div class="col-12 text-center mt-4">
+                            <button type="submit" class="btn btn-primary px-5">Soumettre la demande</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (() => {
+            'use strict'
+            const forms = document.querySelectorAll('.needs-validation')
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', event => {
+                    if (!form.checkValidity()) {
+                        event.preventDefault()
+                        event.stopPropagation()
+                    }
+                    form.classList.add('was-validated')
+                }, false)
+            })
+        })()
+    </script>
+</body>
+</html>
